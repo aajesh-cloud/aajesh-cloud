@@ -1,42 +1,125 @@
-The previous update changed some text, but the portfolio still needs these changes. Please work in the existing project and finish them.
 
-Keep the current website’s design: preserve its layout, fonts, colors, spacing, components, animations, and responsive behavior.
 
-### 1. Rewrite the About section
+<!-- ========== HEADER BANNER ========== -->
 
-Replace the current About text completely. Write a short, natural introduction using only these facts:
+<div align="center">
 
-- I’m Inapanuri Aajesh Babu, an aspiring AI/ML engineer.
-- I’m pursuing a B.Tech in Artificial Intelligence and Machine Learning at St. Mary’s Engineering College in Hyderabad.
-- I’m based in Hyderabad, Telangana, India.
-- My skills include programming, web development, machine learning, and generative AI.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=YOUR%20NAME&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%7C%20ML%20%7C%20Python%20Developer&descAlignY=55&descSize=18" width="100%"/>
 
-Do not leave any sentences from the previous owner’s biography. Don’t invent work experience, achievements, or personal interests.
+# Hi there, I'm YOUR NAME 👋
 
-### 2. Replace the project images
+### 🎓 AIML Student | Aspiring AI/ML Engineer
 
-The project cards still show the previous owner’s images. Replace every old project image with a visual that matches its project:
+*Building intelligent applications and solving real-world problems with technology.*
 
-1. **EVGrid – EV Charging Management System:** EV charging station or charging-management visual.
-2. **AI-Powered Career Roadmap Agent:** AI career-planning or roadmap visual.
-3. **SmartBusTracking System:** bus tracking or transit-map visual.
-4. **Power BI Sales & Profit Analytics Dashboard:** sales and profit analytics dashboard visual.
-5. **Car Price Prediction Using Machine Learning:** car and price-prediction visual.
+</div>
 
-Use an available image-generation tool if one is accessible in this environment. Keep the images consistent with the existing site’s visual style and the project image areas’ dimensions. If image generation is unavailable, use suitable project images already in the repository or create simple project-specific visuals using the project’s existing assets and styling. Do not leave the previous owner’s project screenshots in place. Update image alt text too.
+---
 
-### 3. Replace the hero photo using my uploaded photo
+## 🚀 About Me
 
-I am uploading my photo to Claude Code. Use that uploaded photo as the identity reference to create or prepare a portfolio portrait for the existing hero image area. Keep my face and identity recognizable; match the existing hero image’s visual treatment and proportions as closely as possible. Do not substitute another person or leave the previous owner’s image.
+- 🎓 I'm an Artificial Intelligence & Machine Learning student.
+- 🌱 Currently learning Machine Learning, Deep Learning and Generative AI.
+- 💻 Interested in Python, AI applications and Full Stack Development.
+- 🤖 Building practical AI/ML and software development projects.
+- 🎯 My goal is to become a skilled AI/ML Engineer.
+- 🤝 Open to internships, collaborations and learning opportunities.
 
-If image generation or editing is unavailable, use my uploaded photo, cropped or adjusted to fit the existing hero image area. Keep the existing layout and styling.
+---
 
-### 4. Remove Experience
+## 🛠️ Technical Skills
 
-Remove the Experience section from the page, including its old employment entries. Remove the Experience navigation link as well so it doesn’t point to a missing section. Preserve the styling and behavior of the remaining sections.
+### Programming Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### 5. Check the finished result
+### AI / Machine Learning
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
-Search the project for any remaining previous-owner biography, experience, project images, contact details, or links. Replace or remove them where appropriate. Keep my email, GitHub, and LinkedIn details from the previous prompt. Don’t change unrelated design or code.
+### Web Development
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 
-When finished, summarize what you changed and identify any image-generation step you could not complete.
+### Database & Tools
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+## 💻 My Featured Projects
+
+### 🚌 SmartBusTracking
+Real-time bus tracking application with GPS, live location, ETA and notifications.
+
+**Tech:** React, Node.js, Express, MongoDB, Socket.IO
+
+### 🛡️ ScamShield AI
+AI-powered digital risk protection project.
+
+**Tech:** Python, AI/ML
+
+### 🚗 Car Price Prediction
+Machine Learning model to predict used car prices.
+
+**Tech:** Python, Pandas, Scikit-learn, Streamlit
+
+### 🤖 AI Student Career Roadmap
+An AI agent that helps students identify skill gaps and build personalized career roadmaps.
+
+**Tech:** Python, LangChain, LLMs
+
+### ⚡ EVGrid
+Electric Vehicle Charging Station and Energy Management System.
+
+**Tech:** MySQL, Express.js, JavaScript
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" width="48%"/>
+
+<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" width="70%"/>
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 "Learning, Building, and Growing Every Day."
+
+⭐ Thanks for visiting my profile!
+
+</div>
