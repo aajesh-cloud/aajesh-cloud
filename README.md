@@ -4,7 +4,7 @@
 <br/><a href="https://www.linkedin.com/in/inapanuri-aajesh-babu-561239380/">
 <img src="https://img.shields.io/badge/LINKEDIN-0878C9?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto: aajeshinapanuri@gmail.com">
 <img src="https://img.shields.io/badge/GMAIL-D94B3D?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://github.com/aajesh-cloud">
