@@ -108,19 +108,15 @@ Recommending restaurants based on user preferences.
 
 ---
 
-## 📊 GitHub Statistics
+
+## 📊 GitHub Contributions
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=aajesh-cloud&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aajesh-cloud&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=aajesh-cloud&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+<img src="https://ghchart.rshah.org/aajesh-cloud" alt="Aajesh's GitHub Contribution Graph" width="100%"/>
 
 </div>
+
 
 ---
 
